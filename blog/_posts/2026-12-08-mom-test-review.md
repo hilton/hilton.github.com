@@ -17,8 +17,9 @@ and skips the additional 150 pages of fluff that most business books typically a
 ## Customer questions
 
 The book’s title comes from its core idea: don’t ask your mum – or anyone at all – 
-if they like your business/product idea, because they will inevitably lie to you.
+if they like your product, because they will inevitably lie to you.
 Useful answers require better questions.
+
 After introducing this on the first page of chapter 1,
 most business books would reveal a model with a fancy name, and a special diagram.
 This book doesn’t do that.

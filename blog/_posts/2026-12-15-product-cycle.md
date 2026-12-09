@@ -75,8 +75,8 @@ while delivery continues as before.
 Complete the cycle during the next three months:
 
 {:start="4"}
-4. **Delivery** – now align delivery with your roadmap objectives for the next three months
-5. **Measuring outcomes** – measure the business outcomes that your roadmap objectives aim to achieve, and add [feature analytics](feature-analytics) to your _collecting feedback_ process.
+1. **Delivery** – now align delivery with your roadmap objectives for the next three months
+2. **Measuring outcomes** – measure the business outcomes that your roadmap objectives aim to achieve, and add [feature analytics](feature-analytics) to your _collecting feedback_ process.
 
 Finally, repeat and improve the feedback loop, ideally reducing the delivery cycle time.
 You can improve faster if you release daily or weekly, rather than quarterly, and get feedback sooner.

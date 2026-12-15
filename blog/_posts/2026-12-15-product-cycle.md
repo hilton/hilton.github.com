@@ -59,9 +59,18 @@ _Contextual feedback loops_ mean getting feedback from how customers use the _re
 as input to use alongside what you learn from product discovery.
 Crucially, this includes measuring defined _business outcomes_.
 
+## Product artefacts
+
+Despite its simplicity, the above process map becomes more complex when you start considering the artefacts each sub-process produces:
+
+![The product cycle with sub-process artefacts](product-cycle-artefacts.webp)
+
+The story already becomes team-specific at this level of detail.
+Each product team will choose their own set of artefacts, to match how they work.
+
 ## Product management in six months
 
-Given the product cycle above, you can think of introducing product management as establishing its processes.
+Given the product cycle above, you can think of introducing product management as establishing its processes and artefacts.
 Once you have established every process in the feedback cycle, you can continue with optimisation.
 But first, you need to set up the initial loop.
 

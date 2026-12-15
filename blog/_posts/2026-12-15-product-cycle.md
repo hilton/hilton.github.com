@@ -17,8 +17,8 @@ The traditional short answer focuses on three priorities:
 2. product
 3. process
 
-If you already work at the company in a different role, say, then you probably know all of the people.
-You may even know as much as anyone else about the product.
+If you already work at the company in a different role, say, then you probably already know the _people_.
+You may even know as much as anyone else about the _product_.
 You still need a product management process, and preferably with a simple way to get started.
 
 ## The Boudoukhane Cycle
@@ -41,12 +41,6 @@ A few years ago, Mehdi Boudoukhane posted
 The _virtuous cycle_ refers to the company that Boudoukhane co-founded and led, called,
 not at all coincidentally, [Cycle](cycle-review).
 
-## Product processes
-
-You can redraw the Boudoukhane Cycle as a simplified set of product processes:
-
-![The product cycle as a feedback loop of processes](product-cycle.jpg)
-
 The first two steps refer to product discovery, and the third is product strategy and planning,
 based on three inputs:
 
@@ -59,13 +53,17 @@ _Contextual feedback loops_ mean getting feedback from how customers use the _re
 as input to use alongside what you learn from product discovery.
 Crucially, this includes measuring defined _business outcomes_.
 
-## Product artefacts
+## Product processes
 
-Despite its simplicity, the above process map becomes more complex when you start considering the artefacts each sub-process produces:
+You can redraw the Boudoukhane Cycle as a simplified set of product processes:
+
+![The product cycle as a feedback loop of processes](product-cycle.jpg)
+
+Despite its simplicity, this process map becomes more complex when you start considering the artefacts each sub-process produces:
 
 ![The product cycle with sub-process artefacts](product-cycle-artefacts.webp)
 
-The story already becomes team-specific at this level of detail.
+At this level of detail, the story already becomes team-specific.
 Each product team will choose their own set of artefacts, to match how they work.
 
 ## Product management in six months

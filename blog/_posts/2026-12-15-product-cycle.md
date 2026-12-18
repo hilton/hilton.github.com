@@ -57,7 +57,7 @@ Crucially, this includes measuring defined _business outcomes_.
 
 ## Product processes
 
-You can redraw the Boudoukhane Cycle as a simplified set of product processes:
+You can redraw the Boudoukhane Cycle as a simplified set of product processes, arranged in a feedback loop:
 
 ![The product cycle as a feedback loop of processes](product-cycle.jpg)
 

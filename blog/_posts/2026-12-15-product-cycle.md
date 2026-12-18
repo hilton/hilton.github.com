@@ -28,6 +28,8 @@ A few years ago, Mehdi Boudoukhane posted
 
 ![Product management in one drawing, by Mehdi Boudoukhane](product-cycle-boudoukhane.jpg)
 
+He wrote:
+
 > 1. Capture feedback from many sources (inbound & outbound)
 > 2. Extract quality insights (ideally customer quotes)
 > 3. Create (no bullshit) roadmaps that take a stance instead of trying to please everyone
